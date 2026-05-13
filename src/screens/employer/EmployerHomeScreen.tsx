@@ -17,6 +17,13 @@ const QUICK_CATS = [
   { icon: 'document-text-outline' as const, label: 'كتابة' },
   { icon: 'language-outline' as const, label: 'ترجمة' },
   { icon: 'shield-checkmark-outline' as const, label: 'أمن' },
+  { icon: 'construct-outline' as const, label: 'بناء' },
+  { icon: 'water-outline' as const, label: 'سباكة' },
+  { icon: 'flash-outline' as const, label: 'كهرباء' },
+  { icon: 'cut-outline' as const, label: 'نجارة' },
+  { icon: 'brush-outline' as const, label: 'دهان' },
+  { icon: 'thermometer-outline' as const, label: 'تكييف' },
+  { icon: 'hammer-outline' as const, label: 'صيانة' },
 ];
 
 export default function EmployerHomeScreen({ navigation }: any) {

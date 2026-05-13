@@ -21,13 +21,20 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": false,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.salaheddinetabet00.workup"
     },
     "web": {
       "favicon": "./assets/appIcone.png"
     },
     "plugins": [
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "37e905f2-0f4a-4b9d-b1d5-a2fcfc229ae2"
+      }
+    },
+    "owner": "salaheddinetabet00"
   }
 }
