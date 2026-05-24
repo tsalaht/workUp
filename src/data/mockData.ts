@@ -25,7 +25,7 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'u1',
     name: 'علاء طير',
-    email: 'ahmed@workup.dz',
+    email: 'ahmed@AM Work.dz',
     password: '123456',
     role: 'employer',
     avatar: 'أ',
@@ -42,7 +42,7 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'u2',
     name: 'سارة حميد',
-    email: 'sara@workup.dz',
+    email: 'sara@AM Work.dz',
     password: '123456',
     role: 'employer',
     avatar: 'س',
@@ -59,7 +59,7 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'u3',
     name: 'صلاح ثابت',
-    email: 'youcef@workup.dz',
+    email: 'youcef@AM Work.dz',
     password: '123456',
     role: 'freelancer',
     avatar: 'ي',
@@ -76,7 +76,7 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'u4',
     name: 'مروى',
-    email: 'amina@workup.dz',
+    email: 'amina@AM Work.dz',
     password: '123456',
     role: 'freelancer',
     avatar: 'أم',
@@ -93,7 +93,7 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'u5',
     name: 'كريم مسعود',
-    email: 'karim@workup.dz',
+    email: 'karim@AM Work.dz',
     password: '123456',
     role: 'freelancer',
     avatar: 'ك',
@@ -110,7 +110,7 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'u6',
     name: 'اسيا',
-    email: 'noureddine@workup.dz',
+    email: 'noureddine@AM Work.dz',
     password: '123456',
     role: 'freelancer',
     avatar: 'ن',
@@ -127,7 +127,7 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'u7',
     name: 'محمد الأمين بوزيد',
-    email: 'amine.bouzid@workup.dz',
+    email: 'amine.bouzid@AM Work.dz',
     password: '123456',
     role: 'freelancer',
     avatar: 'م',
@@ -144,7 +144,7 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'u8',
     name: 'عمر بلقاسم',
-    email: 'omar.belkasem@workup.dz',
+    email: 'omar.belkasem@AM Work.dz',
     password: '123456',
     role: 'freelancer',
     avatar: 'ع',
@@ -161,7 +161,7 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'u9',
     name: 'حسين زروق',
-    email: 'hussein.zarouk@workup.dz',
+    email: 'hussein.zarouk@AM Work.dz',
     password: '123456',
     role: 'freelancer',
     avatar: 'ح',
@@ -178,7 +178,7 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'u10',
     name: 'فاطمة الزهراء معلم',
-    email: 'fatima.maalam@workup.dz',
+    email: 'fatima.maalam@AM Work.dz',
     password: '123456',
     role: 'freelancer',
     avatar: 'ف',
@@ -195,7 +195,7 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'u11',
     name: 'رضا شاوي',
-    email: 'redha.chaoui@workup.dz',
+    email: 'redha.chaoui@AM Work.dz',
     password: '123456',
     role: 'freelancer',
     avatar: 'ر',

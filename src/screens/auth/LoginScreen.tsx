@@ -79,7 +79,7 @@ export default function LoginScreen({ navigation }: any) {
       >
         <InputField
           label="البريد الإلكتروني"
-          placeholder="example@workup.dz"
+          placeholder="example@AM Work.dz"
           value={email}
           onChangeText={setEmail}
           keyboardType="email-address"
@@ -130,7 +130,7 @@ export default function LoginScreen({ navigation }: any) {
         <View style={styles.demoCards}>
           <TouchableOpacity
             style={[styles.demoCard, { borderColor: COLORS.primary }]}
-            onPress={() => demoLogin('ahmed@workup.dz')}
+            onPress={() => demoLogin('ahmed@AM Work.dz')}
           >
             <Ionicons name="business-outline" size={22} color={COLORS.primary} />
             <Text style={[styles.demoCardTitle, { color: COLORS.primary }]}>صاحب عمل</Text>
@@ -138,7 +138,7 @@ export default function LoginScreen({ navigation }: any) {
           </TouchableOpacity>
           <TouchableOpacity
             style={[styles.demoCard, { borderColor: COLORS.secondary }]}
-            onPress={() => demoLogin('youcef@workup.dz')}
+            onPress={() => demoLogin('youcef@AM Work.dz')}
           >
             <Ionicons name="code-slash-outline" size={22} color={COLORS.secondary} />
             <Text style={[styles.demoCardTitle, { color: COLORS.secondary }]}>مستقل</Text>

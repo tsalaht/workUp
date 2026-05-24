@@ -14,7 +14,7 @@ const SLIDES = [
     id: '1',
     icon: 'rocket-outline' as const,
     color: COLORS.primary,
-    title: 'مرحباً بك في WorkUp',
+    title: 'مرحباً بك في AM Work',
     subtitle: 'المنصة الجزائرية الأولى للعمل الحر وتوظيف المستقلين المحترفين',
     bg: COLORS.white,
     accent: '#EFF6FF',

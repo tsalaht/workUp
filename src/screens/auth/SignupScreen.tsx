@@ -74,7 +74,7 @@ export default function SignupScreen({ navigation }: any) {
         <Image source={LOGO} style={styles.logo} resizeMode="contain" />
         </View>
         <Text style={styles.headerTitle}>إنشاء حساب جديد</Text>
-        <Text style={styles.headerSub}>انضم إلى مجتمع WorkUp</Text>
+        <Text style={styles.headerSub}>انضم إلى مجتمع AM Work</Text>
       </View>
 
       <ScrollView
@@ -129,7 +129,7 @@ export default function SignupScreen({ navigation }: any) {
         />
         <InputField
           label="البريد الإلكتروني"
-          placeholder="example@workup.dz"
+          placeholder="example@AM Work.dz"
           value={email}
           onChangeText={setEmail}
           keyboardType="email-address"

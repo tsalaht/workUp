@@ -11,14 +11,14 @@ import {
 } from '../data/mockData';
 
 const STORAGE_KEYS = {
-  USERS: '@workup_users',
-  SERVICES: '@workup_services',
-  JOBS: '@workup_jobs',
-  BIDS: '@workup_bids',
-  CHATS: '@workup_chats',
-  NOTIFICATIONS: '@workup_notifications',
-  CURRENT_USER: '@workup_current_user',
-  INITIALIZED: '@workup_initialized',
+  USERS: '@AM Work_users',
+  SERVICES: '@AM Work_services',
+  JOBS: '@AM Work_jobs',
+  BIDS: '@AM Work_bids',
+  CHATS: '@AM Work_chats',
+  NOTIFICATIONS: '@AM Work_notifications',
+  CURRENT_USER: '@AM Work_current_user',
+  INITIALIZED: '@AM Work_initialized',
 };
 
 interface AppContextType extends AppState {
